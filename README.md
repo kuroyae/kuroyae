@@ -44,7 +44,13 @@
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com?user=kuroyae&theme=radical&hide_border=true" />
-<img src="assets/activity.svg" width="100%" alt="Contribution snake" />
+
+<img src="assets/totals.svg" width="100%" alt="Contribution totals" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
+  <img src="assets/github-snake.svg" width="100%" alt="Contribution snake by Platane/snk" />
+</picture>
 
 </div>
 
