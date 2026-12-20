@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 86" width="800" height="86">
+<style>
+text.stat{font:15px monospace;fill:#dccfee}
+.value{font:bold 28px monospace;fill:#ffafd6}
+</style>
+<rect width="800" height="86" rx="18" fill="#17152b"/>
+<text class="value" x="30" y="42">40</text><text class="stat" x="30" y="66">Contributions</text>
+<text class="value" x="325" y="42">17</text><text class="stat" x="325" y="66">Active days</text>
+<text class="value" x="600" y="42">13</text><text class="stat" x="600" y="66">Best day</text>
+</svg>
