@@ -2,11 +2,11 @@
 
 <img src="assets/rooftop.svg" width="100%" alt="A cat overlooking the city at dusk" />
 
-# 「 kuroyam1 」
+# 「 kuroyae 」
 
 <i>kernel gremlin · AOSP tree hoarder · 3AM debugger</i>
 
-<a href="https://github.com/kuroyam1">
+<a href="https://github.com/kuroyae">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1300&color=FF6B9D&center=true&vCenter=true&width=700&lines=Kernel+panics+are+just+aggressive+feedback;Yare+yare+daze...+read+the+dmesg+first;Linux+on+hardware+that+was+never+meant+to+run+it;Ship+it+only+when+it+boots+and+stays+booting" alt="Typing SVG" />
 </a>
 
@@ -33,9 +33,9 @@
 <td valign="middle"><img src="assets/edge.gif" width="230" alt="mood" /></td>
 <td valign="middle" align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=kuroyam1&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true&rank_icon=github" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=kuroyae&show_icons=true&hide_border=true&theme=radical&include_all_commits=true&count_private=true&rank_icon=github" />
 <br/>
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuroyam1&layout=compact&hide_border=true&theme=radical&langs_count=8" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuroyae&layout=compact&hide_border=true&theme=radical&langs_count=8" />
 
 </td>
 </tr>
@@ -43,7 +43,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=kuroyam1&theme=radical&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=kuroyae&theme=radical&hide_border=true" />
+<img src="assets/activity.svg" width="100%" alt="Contribution snake" />
 
 </div>
 
@@ -55,9 +56,11 @@
 
 > *"If it boots, it's not finished — it's just not broken yet."*
 
-<img src="https://komarev.com/ghpvc/?username=kuroyam1&style=for-the-badge&color=FF6B9D&label=VISITORS" />
+<img src="https://komarev.com/ghpvc/?username=kuroyae&style=for-the-badge&color=FF6B9D&label=VISITORS" />
 
 <sub>🌸 GIF assets belong to their respective studios · fan edits</sub>
+
+<img src="assets/cat.svg" width="100%" alt="Walking pixel cat" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B9D,55:C084FC,100:0d1117&height=120&section=footer" width="100%" />
 
