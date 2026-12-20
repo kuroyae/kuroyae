@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/kawaii.gif" width="170" alt="hi" />
+<img src="assets/rooftop.svg" width="100%" alt="A cat overlooking the city at dusk" />
 
 # 「 kuroyam1 」
 

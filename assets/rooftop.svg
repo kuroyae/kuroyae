@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 104" width="1440" height="312" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#211844"/><stop offset=".44" stop-color="#914f99"/>
+      <stop offset=".8" stop-color="#ff849b"/><stop offset="1" stop-color="#ffbc87"/>
+    </linearGradient>
+    <pattern id="windows" width="10" height="12" patternUnits="userSpaceOnUse">
+      <path fill="#865794" d="M1 1h3v3H1zM6 7h3v3H6z"/>
+      <path fill="#ffc09b" d="M6 1h3v3H6z"/>
+    </pattern>
+    <path id="star" fill="#fff5cf" d="M0-3h1v3h3v1H1v3H0V1h-3V0h3z"/>
+    <path id="blocks" d="M0 77h23V65h13v-5h6v5h4v23h10V72h19v13h24V63h12V46h18v32h9V67h21v19h19V75h18v17h16V71h13v-4h5v4h5v15h31V75h20v15h12V65h23v15h11V59h19v22h46V71h18v13h9V54h24v16h8V43h19v44h15v17H0z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h480v104H0z"/>
+  <g fill="#ffdfaa">
+    <circle cx="258" cy="62" r="31" opacity=".14"/>
+    <circle cx="258" cy="62" r="26"/>
+    <path d="M17 19h2v2h-2zM89 27h1v1h-1zM151 13h2v2h-2zM228 24h1v1h-1zM318 16h2v2h-2zM422 28h2v2h-2zM464 11h1v1h-1z"/>
+  </g>
+  <use href="#star" x="54" y="24"/><use href="#star" x="185" y="31"/><use href="#star" x="382" y="15"/>
+  <path fill="#ff9baa" d="M0 43h44v-3h36v3h23v2H0zM185 56h35v-3h26v3h15v2h-76zM254 64h52v2h-52zM211 71h81v3h-81zM296 41h26v-3h23v3h19v2h-68z"/>
+  <path fill="#78457e" d="M0 77h73V61h10V51h3v10h6v16h55V57h10v16h11V47h11v14h10v18h14V66h9v15h37v-5h11v7h16V72h14V55h11v17h20V48h13v19h46V54h19v26h30V44h6v36h45v24H0z"/>
+  <use href="#blocks" fill="#39285c"/><use href="#blocks" fill="url(#windows)"/>
+  <path stroke="#201835" fill="none" d="M-4 23Q49 59 119 29Q154 51 207 50M-4 31Q53 76 119 31M433 28Q458 41 484 33"/>
+  <path fill="#18142e" d="M117 24h3v30h-3zM110 28h17v2h-17zM431 22h3v36h-3zM424 27h17v2h-17zM0 88h84v7h61V83h22v14h138V86h18v-4h91v7h41V76h25v28H0z"/>
+  <path fill="#ffb6b4" d="M323 81h91v1h-91zM117 23h3v2h-3zM431 21h3v2h-3z"/>
+  <!-- Rooftop cat -->
+  <path fill="#18142e" d="M355 82V71h2v-5h2v-5h-3v-3h-2V45h2v2h2v2h3v2h7v-2h2v-2h2v-2h2v14h-2v4h-2v4h3v4h2v5h2v4h9v-2h4v-4h3v6h-2v2h-4v2h-32z"/>
+  <path fill="#ffbaad" d="M354 46h1v12h-1zM356 61h3v1h-3zM357 66h1v5h-1zM355 71h1v9h-1z"/>
+</svg>
